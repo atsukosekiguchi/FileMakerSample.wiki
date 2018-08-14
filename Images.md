@@ -1,2 +1,2 @@
 add images
-![](https://raw.github.com/wiki/atsukosekiguchi/FileMakerSample/images/addLineSampleImage.PNG)
+![addLine.fmp12](https://raw.github.com/wiki/atsukosekiguchi/FileMakerSample/images/addLineSampleImage.PNG)
